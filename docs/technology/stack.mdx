@@ -1,0 +1,93 @@
+---
+id: stack
+title: Technology Stack
+sidebar_label: Stack Overview
+sidebar_position: 1
+---
+
+import { IconCard, CardGrid, Callout, StatusBadge, Step } from '@site/src/components/Icons';
+
+# Technology Stack
+
+The asset management initiative runs on three core systems that need to work together. Currently they don't — not reliably. The MAS 9 upgrade and MREF integration is the technical foundation for closing that gap.
+
+---
+
+## Systems at a glance
+
+<CardGrid cols={2}>
+  <IconCard icon="database" title="Maximo MAS 9" color="#058B84" href="/technology/maximo-mas9">
+    <StatusBadge type="active">Go-live: April 2026</StatusBadge><br/><br/>
+    Work order management, asset records, PM scheduling. Replaces Maximo 7.6. Includes MREF integration layer for Tririga/ICAMP connectivity.
+  </IconCard>
+  <IconCard icon="connect" title="Tririga / MREF" color="#1A3A5C" href="/technology/tririga-mref">
+    <StatusBadge type="active">Active</StatusBadge><br/><br/>
+    UCOP-managed asset registry and space management. MREF (Maximo Real Estate) is the integration bridge between Maximo operational data and ICAMP asset records.
+  </IconCard>
+  <IconCard icon="chart" title="ICAMP Tableau" color="#1A3A5C" href="/technology/icamp-tableau">
+    <StatusBadge type="active">Active</StatusBadge><br/><br/>
+    UCOP capital planning dashboards — FCI scores, DM backlog by building, risk priority maps, year-over-year FCA trends. Access is request-based.
+  </IconCard>
+  <IconCard icon="settings" title="SmartSheet" color="#6B7280">
+    <StatusBadge type="active">Active</StatusBadge><br/><br/>
+    FIN intake and project tracking. Annual cycle. Being reoriented to accept Maximo trend data as a submission input alongside standard cost estimates.
+  </IconCard>
+</CardGrid>
+
+---
+
+## Current state vs. target state
+
+**Current state — systems are disconnected:**
+
+```
+ICAMP Tableau ←── Tririga (UCOP)
+
+Maximo 7.6 ─── Work orders, PMs, asset records
+               (no connection to Tririga/ICAMP)
+```
+
+**Target state — operational data flows upstream:**
+
+```
+ICAMP Tableau ←── Tririga (UCOP) ←── MREF
+                                        ↑
+                                  Maximo MAS 9
+                              (work orders, PMs,
+                               condition observations)
+```
+
+<Callout icon="connect" title="What MREF enables">
+  Work orders in Maximo can be associated with Tririga asset IDs. Condition observations recorded in Maximo propagate to Tririga asset records. Capital planners and ICAMP assessors see operational data between formal FCA cycles — not just at assessment time.
+</Callout>
+
+---
+
+## Implementation phases
+
+<Step number="1" title="Phase 1 — Foundation (FY2026)" color="#058B84">
+  MAS 9 go-live, MREF configuration, asset record alignment between Maximo and ICAMP, governing standard adoption across M&O groups, Working Party reporting templates.
+</Step>
+
+<Step number="2" title="Phase 2 — Integration (FY2027)" color="#1A3A5C">
+  Live ICAMP data pipeline via Tririga/MREF, FIN trend-based intake driven by Maximo pattern analysis, expanded UCSF-specific Tableau dashboards.
+</Step>
+
+<Step number="3" title="Phase 3 — Optimization (FY2027–2028)" color="#1C3528">
+  Retro-commissioning program as FCA trigger, continuous asset condition monitoring, full data quality governance cycle established.
+</Step>
+
+---
+
+## Role of the Maximo System Lead
+
+The Maximo System Lead Administrator is the technical linchpin of the initiative:
+
+- MAS 9 upgrade execution and go-live
+- MREF configuration and data mapping
+- Asset record alignment between Maximo and ICAMP/Tririga
+- Reporting infrastructure for the Monthly Working Party
+- Role-based training before go-live
+- Ongoing data quality governance
+
+The governance structure and standards adoption only produce value if the data infrastructure underneath them is sound.

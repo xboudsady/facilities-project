@@ -1,0 +1,102 @@
+---
+id: overview
+title: Programs Overview
+sidebar_label: Overview
+sidebar_position: 1
+---
+
+import { IconCard, CardGrid, StatusBadge, LayerBadge, Callout } from '@site/src/components/Icons';
+
+# Programs Overview
+
+<LayerBadge layer="l2">Layer 2 — Facilities Projects / Capital Outlay</LayerBadge>
+
+Facilities Projects manages four primary programs, each operating at a different time horizon and funding source. Together they represent the full capital delivery pipeline for UCSF Facilities Services.
+
+```mermaid
+flowchart TD
+    subgraph L1["LAYER 1 — CAPITAL ASSESSMENT · Time Horizon: 15–25 Years"]
+        FCA["🔍 Facilities Condition\nAssessment (FCA)"] ~~~ RISK["🚦 Risk-Priority Scoring\nRed / Yellow / Green"] ~~~ DMB["📊 DM Backlog\nQuantification ($7.5B+)"] ~~~ UCOP["🏛️ UCOP Capital\n& Regent Funding"]
+    end
+
+    subgraph L2["LAYER 2 — FS CAPITAL OUTLAY · Time Horizon: 1–25 Years"]
+        REN["🔄 RENEWAL\n15-yr: Finishes & Controls\n25-yr: MEP Systems"] ~~~ FIN["💰 FIN\nFacilities Investment Needs\nAnnual SmartSheet intake"] ~~~ TI["🏢 TI / SEP\nTenant Improvements\n& Energy Projects"]
+    end
+
+    subgraph L3["LAYER 3 — M&O OPERATIONS · Time Horizon: Annual / Daily"]
+        PM["✅ Preventive\nMaintenance (PM)"] ~~~ CM["🔧 Corrective\nMaintenance (CM)"] ~~~ BCD["📋 Building\nCondition Data"] ~~~ MAS["🖥️ Maximo MAS 9\nAsset & Inventory\nGo-live April 2026"] ~~~ BUD["📅 Annual\nBudget Cycle"]
+    end
+
+    L1 -->|"Funds Renewal"| REN
+    L1 -->|"Scores FIN"| FIN
+    REN -->|"DM $ bridges gaps"| PM
+    FIN -->|"DM $ bridges gaps"| CM
+    MAS --->|"⚠️ DATA GAP — work data should flow up to ICAMP — currently missing"| L1
+
+    style L1 fill:#1A3A5C,color:#ffffff,stroke:#3A6080,stroke-width:2px
+    style L2 fill:#058B84,color:#ffffff,stroke:#03A89E,stroke-width:2px
+    style L3 fill:#1C3528,color:#ffffff,stroke:#3A7055,stroke-width:2px
+    style FCA fill:#243F5C,color:#D0E8F5,stroke:#3A6080
+    style RISK fill:#243F5C,color:#D0E8F5,stroke:#3A6080
+    style DMB fill:#243F5C,color:#D0E8F5,stroke:#3A6080
+    style UCOP fill:#243F5C,color:#D0E8F5,stroke:#3A6080
+    style REN fill:#026B65,color:#C8EDE9,stroke:#03A89E
+    style FIN fill:#026B65,color:#C8EDE9,stroke:#03A89E
+    style TI fill:#026B65,color:#C8EDE9,stroke:#03A89E
+    style PM fill:#254838,color:#C0E4D0,stroke:#3A7055
+    style CM fill:#254838,color:#C0E4D0,stroke:#3A7055
+    style BCD fill:#254838,color:#C0E4D0,stroke:#3A7055
+    style MAS fill:#254838,color:#C0E4D0,stroke:#3A7055
+    style BUD fill:#254838,color:#C0E4D0,stroke:#3A7055
+    linkStyle 4 stroke:#B91C1C,stroke-width:2.5px,stroke-dasharray:6
+```
+*Programs sit in Layer 2 — translating capital assessment into delivered projects*
+
+---
+
+## Programs at a glance
+
+<CardGrid cols={2}>
+  <IconCard icon="building" title="ICAMP / Deferred Maintenance" color="#1A3A5C" href="/programs/icamp">
+    UCOP-managed capital asset assessment program. FCA scoring, DM backlog quantification ($7.5B+ system-wide), Regent capital justification. <br/><br/>
+    <strong>Lead:</strong> Dan Rorvik &nbsp;·&nbsp; <strong>Horizon:</strong> 15–25 years
+  </IconCard>
+  <IconCard icon="refresh" title="Renewal Programs" color="#058B84" href="/programs/renewal">
+    15-year (finishes & building controls, Mission Bay) and 25-year (MEP systems: Dental, Mt. Zion, Kalmanovitz) replacement cycles.<br/><br/>
+    <strong>Lead:</strong> Dan Rorvik &nbsp;·&nbsp; <strong>Horizon:</strong> 15–25 years
+  </IconCard>
+  <IconCard icon="chart" title="Facilities Investment Needs (FIN)" color="#0369A1" href="/programs/fin">
+    Annual bridge funding for major repairs that exceed M&O's operating budget. Intake via SmartSheet. Currently reactive — being reoriented toward trend-based capital escalation.<br/><br/>
+    <strong>Lead:</strong> Dan Rorvik &nbsp;·&nbsp; <strong>Horizon:</strong> Annual
+  </IconCard>
+  <IconCard icon="tool" title="Tenant Improvements" color="#7C3AED" href="/programs/tenant-improvements">
+    Permitted alterations and renovations within UCSF buildings. Now a core service line within unified Project Delivery — same zone oversight, same governance structure.<br/><br/>
+    <strong>Lead:</strong> Janie Peña &nbsp;·&nbsp; <strong>Horizon:</strong> Project-based
+  </IconCard>
+  <IconCard icon="lightning" title="Strategic Energy Partnership (SEP)" color="#D97706" href="/programs/sep">
+    PG&E incentive-based energy efficiency and equipment replacement projects. SEP closeouts should update Maximo and ICAMP records.<br/><br/>
+    <strong>Lead:</strong> TBD &nbsp;·&nbsp; <strong>Horizon:</strong> Project-based
+  </IconCard>
+</CardGrid>
+
+---
+
+## How programs connect
+
+<Callout icon="connect" title="They share a capital planning rationale">
+  ICAMP scores buildings and quantifies the DM backlog. Those scores inform Renewal scoping and justify capital requests to Regents. FIN captures the gap between operating and capital scale — but FIN dollars are DM dollars, so heavy FIN use reduces the Renewal pool. The strategic goal is all programs sharing a single view of building condition sourced from ICAMP and Maximo.
+</Callout>
+
+---
+
+## Zone-based delivery
+
+Senior Project Managers own a geographic portfolio across all active programs:
+
+| Zone | Campus areas |
+|---|---|
+| **Parnassus** | Medical Center, Health Sciences, LPPI, Long Hospital |
+| **Mission Bay** | Mission Hall, Sandler, Rock Hall, BCH, UCSF Medical Center MB |
+| **Outlying Areas** | Mt. Zion, Fresno, Dental Center, Kalmanovitz Library, other sites |
+
+Zone ownership means a Senior PM understands the full capital demand picture for their area — across ICAMP scores, active Renewal, FIN intake, and TI pipeline — not just their assigned projects.

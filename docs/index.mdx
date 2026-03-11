@@ -1,0 +1,92 @@
+---
+id: index
+slug: /
+title: UCSF Facilities Services
+hide_table_of_contents: true
+---
+
+import { Hero, IconCard, CardGrid, Callout, Icon } from '@site/src/components/Icons';
+
+<Hero
+  title="Asset Management Integration Initiative"
+  subtitle="Connecting capital planning, project delivery, and daily operations into a single coherent framework — so UCSF's investment in its buildings is visible, defensible, and strategically managed."
+  actions={[
+    { label: 'Read the Vision →', href: '/strategy/vision' },
+    { label: 'Governance Structure', href: '/governance/structure' },
+  ]}
+/>
+
+## Three layers, one framework
+
+The work spans a 25-year capital planning horizon down to daily maintenance — but those layers have historically operated in silos. This initiative closes that gap.
+
+<CardGrid cols={3}>
+  <IconCard icon="building" title="ICAMP / Deferred Maintenance" color="#1A3A5C" href="/programs/icamp">
+    Facility condition assessment, risk scoring, and DM backlog quantification. Feeds UCOP capital reporting. <strong>Time horizon: 15–25 years.</strong>
+  </IconCard>
+  <IconCard icon="wrench" title="Facilities Projects / Capital Outlay" color="#058B84" href="/programs/overview">
+    Renewal, FIN, Tenant Improvements, SEP — translating capital assessment into delivered projects. <strong>Time horizon: 1–25 years.</strong>
+  </IconCard>
+  <IconCard icon="hammer" title="Maintenance & Operations" color="#1C3528" href="/operations/overview">
+    Daily and annual work execution — preventive maintenance, corrective repairs, building condition data. <strong>Time horizon: Annual / Daily.</strong>
+  </IconCard>
+</CardGrid>
+
+```mermaid
+flowchart TD
+    subgraph L1["LAYER 1 — CAPITAL ASSESSMENT · Time Horizon: 15–25 Years"]
+        FCA["🔍 Facilities Condition\nAssessment (FCA)"] ~~~ RISK["🚦 Risk-Priority Scoring\nRed / Yellow / Green"] ~~~ DMB["📊 DM Backlog\nQuantification ($7.5B+)"] ~~~ UCOP["🏛️ UCOP Capital\n& Regent Funding"]
+    end
+
+    subgraph L2["LAYER 2 — FS CAPITAL OUTLAY · Time Horizon: 1–25 Years"]
+        REN["🔄 RENEWAL\n15-yr: Finishes & Controls\n25-yr: MEP Systems"] ~~~ FIN["💰 FIN\nFacilities Investment Needs\nAnnual SmartSheet intake"] ~~~ TI["🏢 TI / SEP\nTenant Improvements\n& Energy Projects"]
+    end
+
+    subgraph L3["LAYER 3 — M&O OPERATIONS · Time Horizon: Annual / Daily"]
+        PM["✅ Preventive\nMaintenance (PM)"] ~~~ CM["🔧 Corrective\nMaintenance (CM)"] ~~~ BCD["📋 Building\nCondition Data"] ~~~ MAS["🖥️ Maximo MAS 9\nAsset & Inventory\nGo-live April 2026"] ~~~ BUD["📅 Annual\nBudget Cycle"]
+    end
+
+    L1 -->|"Funds Renewal"| REN
+    L1 -->|"Scores FIN"| FIN
+    REN -->|"DM $ bridges gaps"| PM
+    FIN -->|"DM $ bridges gaps"| CM
+    MAS --->|"⚠️ DATA GAP — work data should flow up to ICAMP — currently missing"| L1
+
+    style L1 fill:#1A3A5C,color:#ffffff,stroke:#3A6080,stroke-width:2px
+    style L2 fill:#058B84,color:#ffffff,stroke:#03A89E,stroke-width:2px
+    style L3 fill:#1C3528,color:#ffffff,stroke:#3A7055,stroke-width:2px
+    style FCA fill:#243F5C,color:#D0E8F5,stroke:#3A6080
+    style RISK fill:#243F5C,color:#D0E8F5,stroke:#3A6080
+    style DMB fill:#243F5C,color:#D0E8F5,stroke:#3A6080
+    style UCOP fill:#243F5C,color:#D0E8F5,stroke:#3A6080
+    style REN fill:#026B65,color:#C8EDE9,stroke:#03A89E
+    style FIN fill:#026B65,color:#C8EDE9,stroke:#03A89E
+    style TI fill:#026B65,color:#C8EDE9,stroke:#03A89E
+    style PM fill:#254838,color:#C0E4D0,stroke:#3A7055
+    style CM fill:#254838,color:#C0E4D0,stroke:#3A7055
+    style BCD fill:#254838,color:#C0E4D0,stroke:#3A7055
+    style MAS fill:#254838,color:#C0E4D0,stroke:#3A7055
+    style BUD fill:#254838,color:#C0E4D0,stroke:#3A7055
+    linkStyle 4 stroke:#B91C1C,stroke-width:2.5px,stroke-dasharray:6
+```
+
+<Callout icon="alert" title="The structural problem" type="warning">
+  M&O work execution data — condition observations, corrective repair patterns, failed PMs — has no consistent path back into ICAMP's facility condition scoring. Capital decisions are being made with incomplete information. This is the gap this initiative closes.
+</Callout>
+
+## Explore by audience
+
+<CardGrid cols={2}>
+  <IconCard icon="people" title="FSLT Directors & Leadership" color="#1A3A5C" href="/strategy/vision">
+    Strategy framing, the capital-to-operations gap, what we're asking FSLT to recognize and resource.
+  </IconCard>
+  <IconCard icon="map" title="Project Managers & Program Leads" color="#058B84" href="/programs/overview">
+    Program details, zone assignments, governance participation, and MAS 9 transition.
+  </IconCard>
+  <IconCard icon="hammer" title="M&O Leads & Building Engineers" color="#1C3528" href="/operations/overview">
+    How M&O connects to the initiative, Working Party participation, and asset standards adoption.
+  </IconCard>
+  <IconCard icon="database" title="System Administrators" color="#6B7280" href="/technology/stack">
+    Technology stack, Maximo MAS 9 go-live, MREF integration, and data pipeline plan.
+  </IconCard>
+</CardGrid>

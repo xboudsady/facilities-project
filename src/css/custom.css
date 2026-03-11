@@ -1,0 +1,223 @@
+/* UCSF Facilities Services — Custom Theme */
+
+:root {
+  --ifm-color-primary: #058B84;
+  --ifm-color-primary-dark: #047a74;
+  --ifm-color-primary-darker: #04736d;
+  --ifm-color-primary-darkest: #035f5a;
+  --ifm-color-primary-light: #069c94;
+  --ifm-color-primary-lighter: #07a39b;
+  --ifm-color-primary-lightest: #09b7ae;
+
+  --ifm-navbar-background-color: #1A3A5C;
+  --ifm-navbar-link-color: #ffffff;
+  --ifm-navbar-link-hover-color: #9CDED9;
+  --ifm-navbar-logo-filter: brightness(0) invert(1);
+
+  --ifm-font-family-base: 'Segoe UI', Arial, sans-serif;
+  --ifm-heading-font-family: 'Segoe UI', Arial, sans-serif;
+  --ifm-code-font-size: 90%;
+
+  --ifm-footer-background-color: #1A3A5C;
+  --ifm-footer-color: #A8C4D4;
+  --ifm-footer-link-color: #9CDED9;
+
+  --ifm-table-head-background: #EEF3F8;
+  --ifm-table-stripe-background: #F8FAFB;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #9CDED9;
+  --ifm-background-color: #0f2333;
+  --ifm-navbar-background-color: #0D2A44;
+  --ifm-footer-background-color: #0D2A44;
+}
+
+/* ── Navbar ──────────────────────────────────────────────────────────── */
+.navbar {
+  box-shadow: 0 2px 8px rgba(26, 58, 92, 0.25);
+}
+
+.navbar__title {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.navbar__link {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* ── Hero / Home ─────────────────────────────────────────────────────── */
+.hero--primary {
+  background: linear-gradient(135deg, #1A3A5C 0%, #058B84 100%);
+  color: #ffffff;
+  padding: 4rem 2rem;
+}
+
+.hero__title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.hero__subtitle {
+  font-size: 1.1rem;
+  color: #C8EDE9;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ── Layer badges ────────────────────────────────────────────────────── */
+.layer-badge {
+  display: inline-block;
+  padding: 0.2rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.layer-badge--l1 { background: #1A3A5C; color: #ffffff; }
+.layer-badge--l2 { background: #058B84; color: #ffffff; }
+.layer-badge--l3 { background: #1C3528; color: #ffffff; }
+.layer-badge--gap { background: #FEE2E2; color: #B91C1C; border: 1px solid #FECACA; }
+
+/* ── Callout boxes ───────────────────────────────────────────────────── */
+.callout {
+  border-left: 4px solid var(--ifm-color-primary);
+  background: #EEF3F8;
+  padding: 1rem 1.25rem;
+  border-radius: 0 6px 6px 0;
+  margin: 1.25rem 0;
+}
+
+[data-theme='dark'] .callout {
+  background: #1a2f45;
+  border-left-color: #9CDED9;
+}
+
+.callout strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #1A3A5C;
+}
+
+[data-theme='dark'] .callout strong {
+  color: #9CDED9;
+}
+
+.callout--warning {
+  border-left-color: #B91C1C;
+  background: #FEF2F2;
+}
+
+[data-theme='dark'] .callout--warning {
+  background: #2d1515;
+}
+
+/* ── Diagram image ───────────────────────────────────────────────────── */
+.diagram-container {
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.diagram-container img {
+  width: 100%;
+  max-width: 960px;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+.diagram-caption {
+  font-size: 0.8rem;
+  color: #6B7280;
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+/* ── Principle cards ─────────────────────────────────────────────────── */
+.principle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.principle-card {
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  padding: 1.25rem;
+  background: #ffffff;
+}
+
+[data-theme='dark'] .principle-card {
+  background: #1e2d3d;
+  border-color: #2d4060;
+}
+
+.principle-card__number {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #E5E7EB;
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
+
+[data-theme='dark'] .principle-card__number {
+  color: #2d4060;
+}
+
+.principle-card__title {
+  font-weight: 700;
+  color: #058B84;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.principle-card__body {
+  font-size: 0.875rem;
+  color: #4B5563;
+  line-height: 1.55;
+}
+
+[data-theme='dark'] .principle-card__body {
+  color: #9CA3AF;
+}
+
+/* ── Status tags ─────────────────────────────────────────────────────── */
+.status {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status--active    { background: #D1FAE5; color: #065F46; }
+.status--planned   { background: #DBEAFE; color: #1E40AF; }
+.status--inmemo    { background: #FEF3C7; color: #92400E; }
+.status--gap       { background: #FEE2E2; color: #991B1B; }
+
+/* ── Tables ──────────────────────────────────────────────────────────── */
+table {
+  display: table;
+  width: 100%;
+}
+
+th {
+  background: #1A3A5C !important;
+  color: #ffffff !important;
+}
+
+[data-theme='dark'] th {
+  background: #0D2A44 !important;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────────────────── */
+.menu__link--active {
+  font-weight: 700;
+}
